@@ -24,6 +24,7 @@ license {
     visibility: [
         ":__subpackages__",
         "//device/generic/goldfish:__subpackages__",
+        "//device/google/cuttlefish:__subpackages__",
         "//device/google/desktop:__subpackages__",
     ],
     license_kinds: [
@@ -53,6 +54,7 @@ filegroup {
     ],
     visibility: [
         "//device/generic/goldfish:__subpackages__",
+        "//device/google/cuttlefish:__subpackages__",
         "//device/google/desktop:__subpackages__",
     ],
 }
